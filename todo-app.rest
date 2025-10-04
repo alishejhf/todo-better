@@ -1,0 +1,48 @@
+### get /
+GET http://localhost:5003/
+
+###
+POST http://localhost:5003/auth/register
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "password": "password1"
+}
+
+###
+POST http://localhost:5003/auth/login
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "password": "password1"
+}
+
+###
+GET http://localhost:5003/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU5NjAwNzA0LCJleHAiOjE3NTk2ODcxMDR9.6ziI6taaGiiobzRyKs-jyfmHW3ES5GI5H7v49sjG8jM
+
+###
+POST http://localhost:5003/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU5NjAwNzA0LCJleHAiOjE3NTk2ODcxMDR9.6ziI6taaGiiobzRyKs-jyfmHW3ES5GI5H7v49sjG8jM
+Content-Type: application/json
+
+{
+  "task": "Finish coding the projects"
+}
+
+
+### 
+PUT http://localhost:5003/todos/2?page=4
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU5NjAwNzA0LCJleHAiOjE3NTk2ODcxMDR9.6ziI6taaGiiobzRyKs-jyfmHW3ES5GI5H7v49sjG8jM
+Content-Type: application/json
+
+{
+  "completed": 1
+}
+
+### 
+DELETE http://localhost:5003/todos/2
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzU5NjAwNzA0LCJleHAiOjE3NTk2ODcxMDR9.6ziI6taaGiiobzRyKs-jyfmHW3ES5GI5H7v49sjG8jM
+
