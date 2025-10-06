@@ -29,8 +29,8 @@ A full-stack todo application built with Node.js, PostgreSQL database, Prisma OR
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/alishejhf/todo.git
-   cd chapter_4
+   git clone git@github.com:alishejhf/todo-better.git
+   cd todo-better
    ```
 
 2. Start the application with Docker Compose:
@@ -85,7 +85,7 @@ The application provides RESTful API endpoints for todo management and user auth
 ## Project Structure
 
 ```
-chapter_4/
+todo-app/
 ├── prisma/
 │   ├── schema.prisma           # Prisma schema definition
 │   └── migrations/             # Database migrations
