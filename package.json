@@ -1,7 +1,7 @@
 {
-  "name": "chapter_3",
+  "name": "chapter_4",
   "version": "1.0.0",
-  "description": "A full stak todo application (using nodejs, sqlite database and jwt authentication)",
+  "description": "A dockerized full stak todo application (using nodejs, PostgreSQL database, Prisma ORM, and jwt authentication)",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -12,8 +12,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@prisma/client": "^6.16.3",
     "bcryptjs": "^3.0.2",
     "express": "^5.1.0",
-    "jsonwebtoken": "^9.0.2"
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.16.3",
+    "prisma": "^6.16.3"
   }
 }
